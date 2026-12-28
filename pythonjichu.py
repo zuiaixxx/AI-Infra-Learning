@@ -41,6 +41,8 @@ def fn():
     print("fn")
     raise ValueError("boom2")
 fn()
+fn()
+fn()
 """
 from contextlib import contextmanager
 
